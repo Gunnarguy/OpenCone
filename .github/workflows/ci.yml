@@ -14,6 +14,10 @@ concurrency:
   group: preflight-${{ github.ref }}
   cancel-in-progress: true
 
+# Every job only reads the repository (CodeQL actions/missing-workflow-permissions, 2026-12-17).
+permissions:
+  contents: read
+
 jobs:
   preflight:
     runs-on: macos-15
