@@ -15,7 +15,7 @@ App Store Connect only prints its plan unless `--go` is passed.
 
 Xcode Cloud's "Default" workflow archives every push to main and uploads build N for run N.
 """
-import hashlib, json, os, sys, time, urllib.error, urllib.request
+import hashlib, json, os, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 import jwt
@@ -225,6 +225,9 @@ def attach(number, go):
 
 
 def submit(go):
+    # App Store Connect copies the last version's text into a new one; this stops old text going to review (2026-12-27)
+    if subprocess.run([sys.executable, os.path.expanduser("~/ASC/listing-check.py"), "OpenCone"]).returncode:
+        sys.exit("the listing is not ready; fix the lines above first")
     v = version_state()
     build = attached_build()
     print(f"version {v['versionString']} {v['appStoreState']}; attached build {build}")

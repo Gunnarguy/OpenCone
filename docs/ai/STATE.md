@@ -49,3 +49,9 @@ with Apple's sheet", and the trap "Going live gives the app a new App Info and n
 ## Exact Next Action
 None for 3.2. Next release: point `release.py`'s `VERSION`, `VERSION_LOC` and `REVIEW_DETAIL` at the new version, write
 `listing-<v>.json` (What's New in OpenIntelligence's layout, plain for a small update), and ask Gunnar what goes in it.
+3.3 exists in App Store Connect since 2026-12-25 (Gunnar: "yes, create both versions and put the keywords in"), not submitted
+and with no build: `VERSION` `e5da3330-7683-4931-98f6-705c9b190b3c`, `VERSION_LOC` `bb64a43c-4007-439f-9b93-ed52bf2fb006`,
+`REVIEW_DETAIL` `babb1c1c-848b-41bf-9b82-c47b72fb8dfd`; the app info has a new id too (`42142cf3-d3ec-4365-9152-eae224b82f7d`), so look up
+`APP_INFO_LOC` again. Its keywords are the approved line in `scripts/asc/listing-next.json` (98 of 100), read back. Everything
+else, including What's New, is still 3.2's text. `release.py` still points at 3.2, and the Xcode project still says 3.2.
+`python3 ~/ASC/listing-check.py OpenCone` lists what is left; since 2026-12-27 `release.py submit` runs it first and stops if anything is.
