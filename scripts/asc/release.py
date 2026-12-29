@@ -21,11 +21,11 @@ from pathlib import Path
 import jwt
 
 APP = "6744467668"
-VERSION = "aee60eed-2df1-4c2e-9e49-9d0f8a78afce"        # 3.2, iOS (3.1 was da441423-1583-4a7f-9f6b-a78e07daac06)
-VERSION_STRING = "3.2"
-VERSION_LOC = "c0075b5f-ce73-4716-9e5e-02800c09455a"    # 3.2 en-US (3.1 was 86a435c9-489f-45b1-a877-31fabb501275)
-APP_INFO_LOC = "096ea632-ccba-4e6b-b866-5551cf693dce"   # the app info's en-US (3.2 onward; 3.1's a30a63b6-... is gone)
-REVIEW_DETAIL = "384d610c-9258-4323-acde-8e5d794f572e"  # 3.2 (3.1 was 5e03d3a1-3bcf-4841-9371-bcfb04bc1ab8)
+VERSION = "e5da3330-7683-4931-98f6-705c9b190b3c"        # 3.3, iOS (3.2 was aee60eed-2df1-4c2e-9e49-9d0f8a78afce, 3.1 was da441423-1583-4a7f-9f6b-a78e07daac06)
+VERSION_STRING = "3.3"
+VERSION_LOC = "bb64a43c-4007-439f-9b93-ed52bf2fb006"    # 3.3 en-US (3.2 was c0075b5f-ce73-4716-9e5e-02800c09455a, 3.1 was 86a435c9-489f-45b1-a877-31fabb501275)
+APP_INFO_LOC = "b5d3ed35-94c3-4a07-ac37-c2a1e3e0f7c7"   # 3.3's app info, en-US (3.2 was 096ea632-ccba-4e6b-b866-5551cf693dce; 3.1's a30a63b6-... is gone)
+REVIEW_DETAIL = "babb1c1c-848b-41bf-9b82-c47b72fb8dfd"  # 3.3 (3.2 was 384d610c-9258-4323-acde-8e5d794f572e, 3.1 was 5e03d3a1-3bcf-4841-9371-bcfb04bc1ab8)
 SHOT_TYPE = "APP_IPHONE_67"                             # holds the 1320 x 2868 (6.9-inch) screenshots
 OPEN = {"READY_FOR_REVIEW", "WAITING_FOR_REVIEW", "IN_REVIEW", "UNRESOLVED_ISSUES"}
 LIMITS = {"subtitle": 30, "promotionalText": 170, "description": 4000, "keywords": 100, "whatsNew": 4000}
